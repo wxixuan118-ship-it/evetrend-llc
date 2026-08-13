@@ -1,0 +1,8 @@
+{
+  "name": "evetrend-llc",
+  "version": "1.0.0",
+  "description": "EverTrend LLC official website",
+  "scripts": {
+    "start": "npx serve public -p 3000"
+  }
+}
