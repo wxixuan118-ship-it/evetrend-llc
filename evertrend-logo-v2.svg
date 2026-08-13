@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Evertrend logo</title>
+  <desc id="desc">Evertrend wordmark with a bright yellow monogram and upward trend line.</desc>
+  <rect width="1200" height="320" fill="#050505"/>
+  <g transform="translate(56 40)">
+    <rect width="240" height="240" rx="54" fill="#f7e51e"/>
+    <path
+      d="M52 60h112c13.3 0 24 10.7 24 24s-10.7 24-24 24H100v28h52c13.3 0 24 10.7 24 24s-10.7 24-24 24h-52v28h76c13.3 0 24 10.7 24 24s-10.7 24-24 24H52V60Z"
+      fill="#050505"
+    />
+    <path
+      d="M128 190 204 114h-30c-8.8 0-16-7.2-16-16s7.2-16 16-16h72v72c0 8.8-7.2 16-16 16s-16-7.2-16-16v-30l-77 77c-5 5-13 5-18 0s-5-8 0-13Z"
+      fill="#f7e51e"
+    />
+  </g>
+  <g transform="translate(348 86)">
+    <text
+      x="0"
+      y="88"
+      fill="#f7e51e"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="92"
+      font-weight="850"
+      letter-spacing="0"
+    >Evertrend</text>
+    <text
+      x="4"
+      y="142"
+      fill="#f5f2df"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="28"
+      font-weight="650"
+      letter-spacing="6"
+    >WEBSITE PRODUCTS &amp; AI TOOLS</text>
+  </g>
+</svg>
